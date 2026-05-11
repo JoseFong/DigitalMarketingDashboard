@@ -4,6 +4,7 @@ import { NextRequest, NextResponse } from "next/server";
 export async function GET(){
     try{
         const campaigns= await getAllCampaigns()
+        console.log(campaigns)
         return NextResponse.json(campaigns)
     }catch(e:any){
         return NextResponse.json({message:e.message},{status:500})

@@ -1,0 +1,40 @@
+date,spend,impressions,clicks,conversions,views,channel,campaign
+2026-05-01,120,15000,320,14,4200,Facebook,Promo Verano
+2026-05-01,180,21000,410,18,6100,Google,Promo Verano
+2026-05-01,90,12000,260,9,3500,TikTok,Promo Verano
+2026-05-02,130,17000,340,15,4500,Facebook,Promo Verano
+2026-05-02,200,24000,470,20,6800,Google,Promo Verano
+2026-05-02,100,13000,280,10,3900,TikTok,Promo Verano
+2026-05-03,140,18000,360,16,4700,Facebook,Promo Verano
+2026-05-03,210,25000,490,22,7100,Google,Promo Verano
+2026-05-03,110,14000,300,11,4200,TikTok,Promo Verano
+
+2026-05-04,160,20000,390,17,5000,Facebook,Back to School
+2026-05-04,230,27000,530,24,7600,Google,Back to School
+2026-05-04,120,15000,320,12,4500,TikTok,Back to School
+2026-05-05,170,21000,400,18,5200,Facebook,Back to School
+2026-05-05,240,28000,550,25,7900,Google,Back to School
+2026-05-05,130,16000,340,13,4700,TikTok,Back to School
+2026-05-06,180,22000,420,19,5400,Facebook,Back to School
+2026-05-06,250,29000,570,27,8200,Google,Back to School
+2026-05-06,140,17000,360,14,4900,TikTok,Back to School
+
+2026-05-07,190,23000,440,20,5600,Facebook,Lanzamiento App
+2026-05-07,260,30000,590,28,8500,Google,Lanzamiento App
+2026-05-07,150,18000,380,15,5100,TikTok,Lanzamiento App
+2026-05-08,200,24000,460,21,5800,Facebook,Lanzamiento App
+2026-05-08,270,31000,610,29,8800,Google,Lanzamiento App
+2026-05-08,160,19000,400,16,5300,TikTok,Lanzamiento App
+2026-05-09,210,25000,480,22,6000,Facebook,Lanzamiento App
+2026-05-09,280,32000,630,30,9100,Google,Lanzamiento App
+2026-05-09,170,20000,420,17,5500,TikTok,Lanzamiento App
+
+2026-05-10,220,26000,500,23,6200,Facebook,Black Friday
+2026-05-10,290,33000,650,31,9400,Google,Black Friday
+2026-05-10,180,21000,440,18,5700,TikTok,Black Friday
+2026-05-11,230,27000,520,24,6400,Facebook,Black Friday
+2026-05-11,300,34000,670,32,9700,Google,Black Friday
+2026-05-11,190,22000,460,19,5900,TikTok,Black Friday
+2026-05-12,240,28000,540,25,6600,Facebook,Black Friday
+2026-05-12,310,35000,690,33,10000,Google,Black Friday
+2026-05-12,200,23000,480,20,6100,TikTok,Black Friday

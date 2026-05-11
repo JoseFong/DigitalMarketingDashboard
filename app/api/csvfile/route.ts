@@ -19,7 +19,7 @@ export async function POST(req:NextRequest){
         let metrics:any[] = []
         for(let i=0;i<lines.length;i++){
             let l = lines[i]
-            if(i!==0){
+            if(i!==0 && l.trim()!==""){
                 let parts = l.split(",")
                 if(parts.length!==8) return NextResponse.json({message:"Su archivo .csv tiene la estructura equivocada."},{status:300})
                 const channelName = parts[6].trim().toUpperCase()
